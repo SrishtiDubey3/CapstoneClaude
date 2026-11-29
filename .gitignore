@@ -1,0 +1,55 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+credentials.json
+secrets.json
+*.secret
+service-account*.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Local Claude settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+out/
+target/
+*.egg-info/
+__pycache__/
+*.py[cod]
+node_modules/
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files and logs
+tmp/
+temp/
+*.tmp
+*.bak
+*.log
