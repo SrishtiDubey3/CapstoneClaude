@@ -22,6 +22,13 @@
 | 8 PR creation | PR #1 https://github.com/SrishtiDubey3/CapstoneClaude/pull/1 | n/a (head 72a958c5bf266f4beaac102d40750a8205c15b46) | APPROVED (wording unavailable) | 2026-11-30 | Verbatim wording **unavailable**: not in the session that recorded this closure, and not recorded in this file at the time. PR #1 was created through the GitHub MCP server (`create_pull_request`), per the human's report; GitHub shows head `feature/KAN-4-docsync` and base `feature/agentic-sdlc-framework`, created 2026-11-30T11:18:07Z. |
 | 8 Merge | PR #1 | n/a (merge commit 8309135c268fe6e70d1d08b886d191948e8c7d76) | MERGED (approval wording unavailable) | 2026-11-30 | Verbatim merge approval wording **unavailable** for the same reason. Per the human's report, the GitHub MCP `merge_pull_request` operation returned HTTP 403 repeatedly (exact attempt count and error text not recorded), so the merge was done through the GitHub REST API (merge commit method). GitHub shows merged 2026-11-30T22:20:36Z by `SrishtiDubey3`, merge commit 8309135 with parents 22064a9 and 72a958c, into `feature/agentic-sdlc-framework`. **Not merged into `main`.** |
 | 8 Merge (deviation) | PR #1 | n/a | DEVIATION ACKNOWLEDGED (retrospective) | 2026-12-01 | "I acknowledge and accept the REST API fallback deviation for PR #1 now. Do not misrepresent this retrospective acknowledgment as prior authorization." This is **not** prior authorization. No record shows the REST fallback was authorized before it was used. |
+| 8 Closure docs commit (c8cf325) | docs/sdlc/KAN-4/approvals.md | n/a (commit c8cf3252b3fabca097a18fad2ff811d4510f02c4) | APPROVED (recorded afterwards) | 2026-12-01 | Commit: "I explicitly approve committing the updated KAN-4 closure documentation on the current feature/agentic-sdlc-framework branch." Push: "I explicitly approve pushing the existing KAN-4 closure documentation commit to GitHub." Both were given before the actions and are recorded here for the first time. |
+| 8 PR #2 creation | PR #2 https://github.com/SrishtiDubey3/CapstoneClaude/pull/2 | n/a (head c8cf3252b3fabca097a18fad2ff811d4510f02c4) | APPROVED | 2026-12-01 | "I explicitly approve creating the final integration pull request through GitHub MCP." Head `feature/agentic-sdlc-framework`, base `main`. Created through GitHub MCP (`create_pull_request`); GitHub shows created 2026-11-30T22:51:58Z (UTC), 57 files, 4 commits, `mergeable_state` clean, 0 check runs. |
+| 8 PR #2 merge (first approval, not acted on) | PR #2 | n/a | APPROVED, NOT EXECUTED | 2026-12-01 | "I explicitly approve merging PR #2 through the GitHub MCP server." Not acted on: `CLAUDE.md` requires the approval to be recorded in this file first, and recording it needed a commit that would have changed the approved head SHA (c8cf325). The orchestrator stopped before merging and offered options. |
+| 8 PR #2 merge (recording-order deviation) | PR #2 | n/a | DEVIATION AUTHORIZED (before the merge) | 2026-12-01 | "I choose Option 1: merge now and record the approval and closure evidence afterwards." and "I explicitly authorize this deviation from the approval-recording order in CLAUDE.md for PR #2 only." This was given **before** the merge, for PR #2 only. |
+| 8 PR #2 merge | PR #2 https://github.com/SrishtiDubey3/CapstoneClaude/pull/2 | n/a (approved head c8cf3252b3fabca097a18fad2ff811d4510f02c4; merge commit 30e8f3224a8df7e36ce4fe33c0ba4f988018be88) | MERGED | 2026-12-01 | "I approve merging PR #2 into main through GitHub MCP using the merge commit method." Merged through GitHub MCP (`merge_pull_request`, method `merge`, `expectedHeadSha` c8cf325) into `main`. GitHub shows merged 2026-11-30T22:58:13Z (UTC) by `SrishtiDubey3`. **No HTTP 403 and no REST API fallback occurred for PR #2.** This row was written **after** the merge, on `main`, under the authorization in the row above. |
+| 8 Closure record | docs/sdlc/KAN-4/approvals.md | n/a | APPROVED (post-merge recording) | 2026-12-01 | "I explicitly approve updating approvals.md with the PR #2 closure evidence." The human also directed that this record be made on the existing `main` branch, with no new branch. |
+| 8 Closure record commit | docs/sdlc/KAN-4/approvals.md | n/a (hash is that of the committed file; see git history) | APPROVED (recorded before the commit; push not yet approved) | 2026-12-01 | "I explicitly approve committing the final PR #2 closure documentation update on the main branch." Commit message given by the human: "docs: record final KAN-4 capstone closure evidence". Push to `origin/main` is **not** approved by this statement and needs a separate approval. |
 
 ## Stage history notes
 - 2026-11-30 — Stage 3 design review, cycle 1: verdict **FAIL** (1 BLOCKING, 3 MAJOR, 6 MINOR). The evidence is kept in `design-review.md` (hash 47f070a…). The approved architecture at hash be580f4… is still in this table for traceability, and will be visible in git history once committed.
@@ -61,3 +68,29 @@
       read-only credentials has not been done.
     - No CI checks are configured: there is no `.github/` directory, and PR #1 has 0 check runs.
     - The secret-scan hook covers only commits Claude Code makes through Bash or PowerShell.
+- 2026-12-01 — Stage 8 closure evidence (PR #2, final integration into `main`).
+  - **PR:** https://github.com/SrishtiDubey3/CapstoneClaude/pull/2. Head `feature/agentic-sdlc-framework`
+    at `c8cf3252b3fabca097a18fad2ff811d4510f02c4` (the approved SHA, unchanged at merge time).
+    Base `main`, previously f93023649ed7a0c51c873758b4fa90520cc914d2. Merge commit
+    `30e8f3224a8df7e36ce4fe33c0ba4f988018be88`, with parents f930236 and c8cf325, so the
+    history is preserved. 57 files changed, 4 commits. After the merge, the tree of `main` was
+    identical to the tree of the head branch, and `docs/codemie/` is not on `main`.
+  - **Tools used:** creation and merge both went through GitHub MCP. The merge used the merge commit
+    method. **No HTTP 403 occurred and no REST API fallback was used for PR #2.** This differs
+    from PR #1, whose REST merge remains a documented deviation, unchanged above.
+  - **Authorization timing, stated exactly.** The human authorized the PR #2 merge, and
+    authorized recording its approval after the merge, **before** the merge happened. This
+    record was written **after** the merge. Until this commit lands, the repository state at the
+    time of the merge (c8cf325) does not contain these entries. The post-merge recording is not
+    evidence that the approval was recorded first.
+  - **Merge-time checks (read-only):** PR open, not a draft, `mergeable_state` clean, head SHA
+    and `main` SHA as expected. Verified through GitHub MCP and `git fetch` / `git ls-remote`.
+  - **Limitations preserved, unchanged by PR #2:**
+    - 237 mock-based tests passed, 0 failed (Stage 7). They were not rerun for PR #2.
+    - Live GitHub, Jira and Confluence API compatibility remains unverified.
+    - Vendor assumptions U1, U4, U5, U7 and U9 remain unverified. No supervised live check with
+      read-only credentials has been done.
+    - No CI is configured: there is no `.github/` directory, and PR #2 had 0 check runs when
+      read before the merge.
+    - The secret-scan hook covers only commits Claude Code makes through Bash or PowerShell.
+  - **Not done:** Jira and Confluence were not modified, and no branches were deleted.
