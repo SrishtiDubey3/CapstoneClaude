@@ -1,0 +1,4 @@
+# Keep shell scripts LF so Git Bash can execute them on Windows (core.autocrlf=true).
+*.sh text eol=lf
+# Store and check out DocSync test fixtures byte-for-byte (golden files are LF, no BOM).
+tests/fixtures/** -text
