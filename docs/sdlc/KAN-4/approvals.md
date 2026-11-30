@@ -19,6 +19,9 @@
 | 6 Code review (re-approval) | docs/sdlc/KAN-4/code-review.md | eb872c8f5ce9a39a3973f421dfa70f892a6ba7b5 | APPROVED | 2026-11-30 | Same statement as Stage 5 re-approval (evidence-based, no re-run) |
 | 7 Verification (re-approval) | docs/sdlc/KAN-4/verification-report.md | 9b5ad8b1860a669ebbc006d6dde1e9374871b300 | APPROVED | 2026-11-30 | Same statement as Stage 5 re-approval (evidence-based, no re-run; 237 passed / 0 failed on unchanged code and tests) |
 | 8 Documentation | docs/sdlc/KAN-4/pr-description.md (+ README.md 93d5249db2de77a4a4aa1dcf848a27e8e6747420, CHANGELOG.md ce779651e2ec033d409016b49f8567c4c6e40375) | da6fee1656a0e8ddfc98fee2c2c1d781098f9997 | APPROVED | 2026-11-30 | "I explicitly approve the completed Stage 8 documentation deliverables, including the README corrections, PR description, and CHANGELOG.md." PR base selected: Option A (head feature/KAN-4-docsync → base feature/agentic-sdlc-framework). Commit and push authorized; PR creation and merge NOT yet authorized. |
+| 8 PR creation | PR #1 https://github.com/SrishtiDubey3/CapstoneClaude/pull/1 | n/a (head 72a958c5bf266f4beaac102d40750a8205c15b46) | APPROVED (wording unavailable) | 2026-11-30 | Verbatim wording **unavailable**: not in the session that recorded this closure, and not recorded in this file at the time. PR #1 was created through the GitHub MCP server (`create_pull_request`), per the human's report; GitHub shows head `feature/KAN-4-docsync` and base `feature/agentic-sdlc-framework`, created 2026-11-30T11:18:07Z. |
+| 8 Merge | PR #1 | n/a (merge commit 8309135c268fe6e70d1d08b886d191948e8c7d76) | MERGED (approval wording unavailable) | 2026-11-30 | Verbatim merge approval wording **unavailable** for the same reason. Per the human's report, the GitHub MCP `merge_pull_request` operation returned HTTP 403 repeatedly (exact attempt count and error text not recorded), so the merge was done through the GitHub REST API (merge commit method). GitHub shows merged 2026-11-30T22:20:36Z by `SrishtiDubey3`, merge commit 8309135 with parents 22064a9 and 72a958c, into `feature/agentic-sdlc-framework`. **Not merged into `main`.** |
+| 8 Merge (deviation) | PR #1 | n/a | DEVIATION ACKNOWLEDGED (retrospective) | 2026-12-01 | "I acknowledge and accept the REST API fallback deviation for PR #1 now. Do not misrepresent this retrospective acknowledgment as prior authorization." This is **not** prior authorization. No record shows the REST fallback was authorized before it was used. |
 
 ## Stage history notes
 - 2026-11-30 — Stage 3 design review, cycle 1: verdict **FAIL** (1 BLOCKING, 3 MAJOR, 6 MINOR). The evidence is kept in `design-review.md` (hash 47f070a…). The approved architecture at hash be580f4… is still in this table for traceability, and will be visible in git history once committed.
@@ -32,3 +35,29 @@
   are new and outside the Stage 5 fingerprint. The new Stage 5 fingerprint is 238e443…. Stages
   5–7 need human re-approval. The orchestrator recommends re-approving them on this evidence
   without re-running the review or tests, but that decision belongs to the human.
+- 2026-12-01 — Stage 8 closure evidence (PR #1).
+  - **PR:** https://github.com/SrishtiDubey3/CapstoneClaude/pull/1. Head `feature/KAN-4-docsync`
+    (72a958c), base `feature/agentic-sdlc-framework`, merge commit
+    `8309135c268fe6e70d1d08b886d191948e8c7d76`. Verified read-only through GitHub MCP
+    (`merged: true`, 47 files, +5939/−2), and the commit was confirmed locally after fetch and
+    fast-forward.
+  - **Tools used:** PR creation through GitHub MCP (succeeded). Merge through the GitHub REST API,
+    after repeated HTTP 403 responses from the GitHub MCP merge operation. The 403 cause was not
+    investigated.
+  - **Deviation from the framework.** `docs/agent-framework-design.md` §7 says: "Don't switch to
+    raw REST calls or another authentication method." The REST merge broke that rule. The
+    human accepted the deviation retrospectively on 2026-12-01. That acceptance is not prior
+    authorization. Credentials were not recorded here.
+  - **Unavailable records.** Verbatim PR creation and merge approval wording is unavailable. It
+    is not reconstructed here.
+  - **Scope.** The merge went into `feature/agentic-sdlc-framework` only. `main` (f930236) does
+    not yet contain the framework or KAN-4 work. A merge into `main` needs a separate approval.
+  - **Limitations preserved (from `verification-report.md` and `pr-description.md`):**
+    - All 237 tests use mocked HTTP responses. No live GitHub, Jira or Confluence API
+      compatibility has been demonstrated.
+    - Unverified vendor assumptions remain: U1 (GitHub README base64), U4 (Jira v3 shape and
+      unknown field IDs), U5 (Confluence `atlas_doc_format` value), U7 (ADF shape of the
+      "Acceptance criteria" label) and U9 (`File.Replace` atomicity). A supervised live check with
+      read-only credentials has not been done.
+    - No CI checks are configured: there is no `.github/` directory, and PR #1 has 0 check runs.
+    - The secret-scan hook covers only commits Claude Code makes through Bash or PowerShell.
