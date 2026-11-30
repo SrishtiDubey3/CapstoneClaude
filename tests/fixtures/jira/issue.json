@@ -1,0 +1,22 @@
+{
+  "id": "10004",
+  "key": "KAN-4",
+  "fields": {
+    "summary": "Implement DocSync",
+    "status": { "name": "To Do" },
+    "description": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        { "type": "paragraph", "content": [ { "type": "text", "text": "Synthetic issue used by the DocSync tests." } ] },
+        { "type": "paragraph", "content": [ { "type": "text", "text": "Acceptance criteria:", "marks": [ { "type": "strong" } ] } ] },
+        { "type": "bulletList", "content": [
+          { "type": "listItem", "content": [ { "type": "paragraph", "content": [ { "type": "text", "text": "First criterion" } ] } ] },
+          { "type": "listItem", "content": [ { "type": "paragraph", "content": [ { "type": "text", "text": "Second criterion" } ] } ] }
+        ] },
+        { "type": "heading", "attrs": { "level": 2 }, "content": [ { "type": "text", "text": "Notes" } ] },
+        { "type": "paragraph", "content": [ { "type": "text", "text": "Owner: " }, { "type": "mention", "attrs": { "id": "synthetic-id", "text": "@Someone" } } ] }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "KAN-4",
+  "fields": {
+    "summary": "Implement DocSync",
+    "status": { "name": "In Progress" },
+    "customfield_10042": "# Field criteria\n\n- Field criterion one",
+    "description": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        { "type": "heading", "attrs": { "level": 3 }, "content": [ { "type": "text", "text": "Acceptance Criteria" } ] },
+        { "type": "paragraph", "content": [ { "type": "text", "text": "Description criterion" } ] }
+      ]
+    }
+  }
+}
