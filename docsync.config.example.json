@@ -1,0 +1,11 @@
+{
+  "githubOwner": "example-org",
+  "githubRepository": "example-repo",
+  "jiraBaseUrl": "https://example.atlassian.net",
+  "jiraIssueKey": "KAN-4",
+  "jiraAcceptanceCriteriaField": null,
+  "confluenceBaseUrl": "https://example.atlassian.net",
+  "confluencePageId": "123456",
+  "outputPath": "project-documentation.md",
+  "timeout": 30
+}

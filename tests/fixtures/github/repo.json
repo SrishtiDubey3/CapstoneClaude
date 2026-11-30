@@ -1,0 +1,7 @@
+{
+  "name": "example-repo",
+  "full_name": "example-org/example-repo",
+  "description": "Synthetic repository for DocSync tests",
+  "default_branch": "main",
+  "private": false
+}
