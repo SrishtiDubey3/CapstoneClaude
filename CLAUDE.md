@@ -10,12 +10,13 @@ Every change to application code goes through these stages, in order:
 
 1. Requirements gathering and clarification — `requirements-agent`
 2. Architecture — `architecture-agent`
-3. Design review — `quality-agent`
-4. Implementation planning — `architecture-agent`
-5. Implementation — `developer-agent`
-6. Code review — `quality-agent`
-7. Verification — `quality-agent`
-8. Pull request creation and merge — orchestrator (main session)
+3. Design review — `design-review-agent`
+4. Implementation planning — `implementation-planning-agent`
+5. Implementation — `developer-agent` (implementation agent)
+6. Code review — `code-review-agent`
+7. Verification — `verification-agent`
+8. Pull request creation and merge — `pull-request-agent`, after separate approvals from the
+   orchestrator (main session)
 
 Start or resume the workflow with `/agentic-sdlc <story source>`. Artifacts for each work item
 go in `docs/sdlc/<work-item-id>/`.
