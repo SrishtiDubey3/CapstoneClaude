@@ -24,7 +24,7 @@ Traceability: <work-item-id>, docs/sdlc/<work-item-id>/
 ```
    The **Development Process** section is always included, even if the human doesn't ask for it.
    It must state:
-   - That the work was done with **GitHub Copilot**, using the Agentic SDLC framework.
+   - That the work was done with **Claude CLI**, using the Agentic SDLC framework.
    - The agentic flow used, with one line per stage that ran, taken from `approvals.md`:
      | Stage | Agent | Artifact | Approved (date, artifact hash) |
      |---|---|---|---|

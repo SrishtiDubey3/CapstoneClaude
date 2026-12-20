@@ -85,7 +85,7 @@ GitHub or git action only when you pass it that action's own approval (step 3).
    ## Changes Made
    ## Test Evidence        (from verification-report.md: commands, counts, verdict)
    ## Known Limitations
-   ## Development Process  (always included: built with GitHub Copilot; agent-by-stage table from approvals.md)
+   ## Development Process  (always included: built with Claude CLI; agent-by-stage table from approvals.md)
    ## Reviewer Checklist   (- [ ] requirements/AC met, - [ ] design followed, - [ ] tests pass, - [ ] no secrets, - [ ] docs updated)
    Traceability: <work-item-id>, docs/sdlc/<work-item-id>/
    ```
